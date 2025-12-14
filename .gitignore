@@ -1,0 +1,15 @@
+build/
+__pycache__
+
+# Install directory
+mockcpp-install/
+
+# Generated header files by Python scripts
+include/mockcpp/ArgumentsListDef.h
+include/mockcpp/DelegatedMethodDef.h
+include/mockcpp/MethodTypeTraitsDef.h
+include/mockcpp/DelegatedMethodGetDef.h
+include/mockcpp/DelegatedMethodGetByVptrDef.h
+include/mockcpp/DestructorAddrGetterDef.h
+include/mockcpp/MethodIndiceCheckerDef.h
+include/mockcpp/DefaultMethodAddrGetterDef.h

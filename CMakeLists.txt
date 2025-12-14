@@ -2,6 +2,7 @@
 CMAKE_MINIMUM_REQUIRED(VERSION 2.6)
 
 PROJECT(mockcpp)
+add_definitions(-std=c++11)  # add
 
 INCLUDE(ProjectVar.txt)
 

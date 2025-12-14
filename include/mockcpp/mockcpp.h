@@ -56,9 +56,9 @@
 #endif
 
 template <bool condition>
-struct static_assert
+struct mockcpp_static_assert
 {
-    typedef int static_assert_failure[condition ? 1 : -1];
+    typedef int mockcpp_static_assert_failure[condition ? 1 : -1];
 };
 
 
